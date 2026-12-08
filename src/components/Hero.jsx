@@ -1,7 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, MessageSquare, Instagram } from 'lucide-react';
+import { Github, Linkedin, MessageSquare, Globe } from 'lucide-react';
 import studentImg from '../assets/student.png';
+const founderPhotoWebp = `${import.meta.env.BASE_URL}hariharan-s-founder-skyrovix.webp`;
 
 const skills = [
   'JavaScript',
@@ -632,20 +633,20 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
             >
-              <h1 className="hero-hello">Hello<span>.</span></h1>
+              <p className="hero-hello" aria-hidden="true">Hello<span>.</span></p>
               
               <div className="hero-name-row">
                 <div className="hero-dash" />
-                <span className="hero-name">I'm Hariharan</span>
+                <h1 className="hero-name" style={{ margin: 0 }}>I&apos;m Hariharan S</h1>
                 <div className="hero-dash hero-dash-right" />
               </div>
               
-              <h2 className="hero-title">Founder & Lead Dev <span className="hero-title-at">at Skyrovix</span></h2>
+              <h2 className="hero-title">Founder &amp; Lead Dev <span className="hero-title-at">at <a href="https://skyrovix.in/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>Skyrovix</a></span></h2>
               
               <TypewriterSubtitle />
 
               <p className="hero-desc">
-                I build modern, scalable, and user-centric digital products that combine clean design, powerful backend architecture, and intelligent AI capabilities.
+                I&apos;m Hariharan S, a student entrepreneur, Full Stack Developer, and Founder &amp; Lead Dev of Skyrovix from Tamil Nadu, India. I build AI-powered applications and digital platforms focused on solving real-world problems.
               </p>
               
               <div className="hero-buttons">
@@ -665,8 +666,8 @@ const Hero = () => {
                   <a href="https://wa.me/919940773204" target="_blank" rel="noopener noreferrer" className="hero-social-btn" aria-label="WhatsApp">
                     <MessageSquare size={18} />
                   </a>
-                  <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" className="hero-social-btn" aria-label="Instagram">
-                    <Instagram size={18} />
+                  <a href="https://skyrovix.in/" target="_blank" rel="noopener noreferrer" className="hero-social-btn" aria-label="Skyrovix Official Website" title="Skyrovix Official Website">
+                    <Globe size={18} />
                   </a>
                 </div>
               </div>
@@ -735,13 +736,21 @@ const Hero = () => {
                 
                 {/* Smooth Floating Cutout Portrait */}
                 <div className="avatar-img-box">
-                  <motion.img 
-                    src={studentImg} 
-                    alt="Hariharan S." 
-                    className="avatar-img"
-                    animate={{ y: [0, -8, 0] }}
-                    transition={{ repeat: Infinity, duration: 4.8, ease: "easeInOut" }}
-                  />
+                  <picture>
+                    <source srcSet={founderPhotoWebp} type="image/webp" />
+                    <motion.img 
+                      src={founderPhotoWebp}
+                      onError={(e) => { e.currentTarget.src = studentImg; }}
+                      alt="Hariharan S – Founder and Lead Developer of Skyrovix" 
+                      width={374}
+                      height={386}
+                      fetchPriority="high"
+                      decoding="async"
+                      className="avatar-img"
+                      animate={{ y: [0, -8, 0] }}
+                      transition={{ repeat: Infinity, duration: 4.8, ease: "easeInOut" }}
+                    />
+                  </picture>
                 </div>
 
                 {/* Dynamic Animated Floating Shapes */}
@@ -789,8 +798,8 @@ const Hero = () => {
                   <a href="https://wa.me/919940773204" target="_blank" rel="noopener noreferrer" className="sidebar-icon" aria-label="WhatsApp">
                     <MessageSquare size={18} />
                   </a>
-                  <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" className="sidebar-icon" aria-label="Instagram">
-                    <Instagram size={18} />
+                  <a href="https://skyrovix.in/" target="_blank" rel="noopener noreferrer" className="sidebar-icon" aria-label="Skyrovix Official Website" title="Skyrovix Official Website">
+                    <Globe size={18} />
                   </a>
                 </div>
               </div>

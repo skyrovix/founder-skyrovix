@@ -103,13 +103,30 @@ function App() {
         </motion.div>
       </main>
       <footer style={{
-        padding: '40px 20px', textAlign: 'center',
+        padding: '48px 20px', textAlign: 'center',
         color: 'var(--text-dim)', borderTop: '1px solid var(--glass-border)',
         marginTop: '0px', fontSize: '0.9rem',
       }}>
         <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
           <div className="glow-line" style={{ marginBottom: '24px' }} />
-          <p>&copy; {new Date().getFullYear()} S Hariharan — Founder of Skyrovix. Built with React & Passion.</p>
+          <p style={{ color: '#e2e8f0', fontWeight: 600, marginBottom: '8px' }}>
+            Hariharan S — Founder &amp; Lead Dev at Skyrovix
+          </p>
+          <p style={{ marginBottom: '16px', fontSize: '0.85rem' }}>
+            Full Stack Developer · AI Developer · Student Entrepreneur · Tamil Nadu, India
+          </p>
+          <nav aria-label="Official websites and social profiles" style={{
+            display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '18px',
+            marginBottom: '18px', fontSize: '0.85rem',
+          }}>
+            <a href="https://founder.skyrovix.in/" style={{ color: '#94a3b8', textDecoration: 'none' }}>founder.skyrovix.in</a>
+            <a href="https://skyrovix.in/" target="_blank" rel="noopener noreferrer" style={{ color: '#94a3b8', textDecoration: 'none' }}>skyrovix.in</a>
+            <a href="https://skyrovix.online/" target="_blank" rel="noopener noreferrer" style={{ color: '#94a3b8', textDecoration: 'none' }}>skyrovix.online</a>
+            <a href="https://www.linkedin.com/in/hariharan-s-92b566381" target="_blank" rel="noopener noreferrer" style={{ color: '#94a3b8', textDecoration: 'none' }}>LinkedIn</a>
+            <a href="https://github.com/hariharan1022" target="_blank" rel="noopener noreferrer" style={{ color: '#94a3b8', textDecoration: 'none' }}>GitHub</a>
+            <a href="mailto:hariharanmahesh34@gmail.com" style={{ color: '#94a3b8', textDecoration: 'none' }}>Email</a>
+          </nav>
+          <p style={{ fontSize: '0.8rem' }}>&copy; {new Date().getFullYear()} Hariharan S — Founder of Skyrovix. Built with React &amp; Passion.</p>
         </div>
       </footer>
     </div>

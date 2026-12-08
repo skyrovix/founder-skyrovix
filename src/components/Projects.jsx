@@ -62,7 +62,9 @@ const ProjectCard = ({ title, description, tags, image, github, live, isAgency, 
         title="Click to view full screenshot"
       >
         <motion.img
-          src={image} alt={title}
+          src={image} alt={`${title} — project by Hariharan S`}
+          loading="lazy"
+          decoding="async"
           className="project-img"
           animate={{ scale: imgHover ? 1.04 : 1 }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
@@ -136,11 +138,11 @@ const Projects = () => {
       isAgency: true,
     },
     {
-      title: 'Skyrovix Web Tech',
-      description: 'Premium digital solutions provider delivering custom full-stack web applications, business software, and API services globally.',
-      tags: ['Agency', 'React.js', 'Tailwind', 'Freelance'],
+      title: 'Skyrovix Official Website & Web Tech',
+      description: 'Official Skyrovix company platform delivering custom full-stack web applications, business software, AI solutions, and API services globally.',
+      tags: ['Agency', 'React.js', 'Tailwind', 'Skyrovix'],
       image: skyrovixWebTechPng,
-      live: 'https://hariharan1022.github.io/skyrovix_tech/',
+      live: 'https://skyrovix.in/',
       isAgency: true,
     },
     {

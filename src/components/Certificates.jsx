@@ -29,7 +29,9 @@ const CertificateCard = ({ title, issuer, image, index, onExpand }) => (
     >
       <img
         src={image}
-        alt={title}
+        alt={`${title} certificate — ${issuer} | Hariharan S`}
+        loading="lazy"
+        decoding="async"
         className="cert-img"
       />
       <div className="cert-img-hover-overlay">

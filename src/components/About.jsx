@@ -207,14 +207,14 @@ const About = () => {
             <h2 className="about-title">About me</h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '40px' }}>
               <p className="about-desc" style={{ marginBottom: 0 }}>
-                Hello! I'm Hariharan S, a passionate Full Stack Developer and the Founder of Skyrovix. I specialize in designing and developing modern web applications using today's most powerful technologies, with a strong focus on performance, scalability, and user experience.
+                I&apos;m <strong>Hariharan S</strong>, a student entrepreneur, Full Stack Developer, and Founder &amp; Lead Dev of <a href="https://skyrovix.in/" target="_blank" rel="noopener noreferrer" style={{ color: '#ff5e43', textDecoration: 'none', fontWeight: 500 }}>Skyrovix</a>, based in Tamil Nadu, India. I am pursuing my B.Tech in Information Technology at Mount Zion College of Engineering and Technology (MZCET).
               </p>
               <p className="about-desc" style={{ marginBottom: 0 }}>
-                As the founder of Skyrovix, I lead the design and development of innovative software solutions, AI-powered applications, and internship management platforms. I enjoy turning ideas into fully functional products that are efficient, secure, and maintainable.
+                I build technology solutions, AI-powered applications, and digital platforms focused on solving real-world problems. Through <a href="https://skyrovix.in/" target="_blank" rel="noopener noreferrer" style={{ color: '#ff5e43', textDecoration: 'none', fontWeight: 500 }}>skyrovix.in</a> and <a href="https://skyrovix.online/" target="_blank" rel="noopener noreferrer" style={{ color: '#ff5e43', textDecoration: 'none', fontWeight: 500 }}>skyrovix.online</a>, I&apos;m working to make practical learning, technology, and industry-oriented opportunities more accessible to students.
               </p>
               <div style={{ padding: '16px 20px', background: 'rgba(255, 94, 67, 0.05)', borderLeft: '3px solid #ff5e43', borderRadius: '0 8px 8px 0', margin: '8px 0' }}>
                 <p className="about-desc" style={{ marginBottom: 0, fontStyle: 'italic', color: '#cbd5e1' }}>
-                  "My mission is to create impactful digital products that simplify complex problems and provide exceptional user experiences."
+                  &ldquo;My mission is to create impactful digital products that simplify complex problems and provide exceptional user experiences.&rdquo;
                 </p>
               </div>
             </div>
